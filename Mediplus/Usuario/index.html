@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta - Medi Plus</title>
+    <link rel="stylesheet" href="styles.css">
+   
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>Medi Plus</h1>
+                <p>Tu farmacia de confianza</p>
+            </div>
+            
+            <nav class="nav-menu">
+                <a href="#" class="nav-item">Inicio</a>
+                <a href="#" class="nav-item">Productos</a>
+                <a href="#" class="nav-item">Ofertas</a>
+                <a href="#" class="nav-item active">Mi Cuenta</a>
+                <a href="#" class="nav-item">Contacto</a>
+            </nav>
+            
+            <div class="user-menu">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">3</span>
+                </div>
+                <div class="user-avatar">MP</div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Welcome Section -->
+        <div class="welcome-section">
+            <div class="welcome-text">
+                <h2>¡Hola, María González!</h2>
+                <p>Bienvenida a tu panel de cliente. Aquí puedes gestionar tus pedidos, productos favoritos y información personal.</p>
+            </div>
+            <div class="promo-card">
+                <h3>Oferta Especial</h3>
+                <p>15% de descuento en vitaminas</p>
+            </div>
+        </div>
+        
+        <!-- Dashboard Cards -->
+        <div class="dashboard-cards">
+            <div class="card">
+                <div class="card-header">
+                    <h3>Mis Pedidos</h3>
+                    <div class="card-icon orders">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                </div>
+                <div class="value">5</div>
+                <div class="description">Pedidos realizados</div>
+                <a href="#" class="action">
+                    Ver todos <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <h3>Favoritos</h3>
+                    <div class="card-icon favorites">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                <div class="value">8</div>
+                <div class="description">Productos guardados</div>
+                <a href="#" class="action">
+                    Ver lista <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <h3>Puntos de Fidelidad</h3>
+                    <div class="card-icon points">
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="value">350</div>
+                <div class="description">Puntos acumulados</div>
+                <a href="#" class="action">
+                    Canjear <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="card">
+                <div class="card-header">
+                    <h3>Historial</h3>
+                    <div class="card-icon history">
+                        <i class="fas fa-history"></i>
+                    </div>
+                </div>
+                <div class="value">12</div>
+                <div class="description">Productos comprados</div>
+                <a href="#" class="action">
+                    Ver detalles <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Pedidos Recientes -->
+        <div class="section">
+            <div class="section-header">
+                <h3>Pedidos Recientes</h3>
+                <button class="btn btn-primary">Ver Historial Completo</button>
+            </div>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>N° Pedido</th>
+                        <th>Fecha</th>
+                        <th>Productos</th>
+                        <th>Total</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#MP-23001</td>
+                        <td>15/09/2023</td>
+                        <td>3 productos</td>
+                        <td>$45.50</td>
+                        <td><span class="status delivered">Entregado</span></td>
+                        <td>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-redo"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#MP-23002</td>
+                        <td>18/09/2023</td>
+                        <td>2 productos</td>
+                        <td>$28.75</td>
+                        <td><span class="status shipped">En camino</span></td>
+                        <td>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-map-marker-alt"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#MP-23003</td>
+                        <td>20/09/2023</td>
+                        <td>5 productos</td>
+                        <td>$67.20</td>
+                        <td><span class="status processing">Procesando</span></td>
+                        <td>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="action-btn"><i class="fas fa-times"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Productos Recomendados -->
+        <div class="section">
+            <div class="section-header">
+                <h3>Productos Recomendados para Ti</h3>
+                <button class="btn btn-secondary">Ver Todos</button>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-pills fa-2x"></i>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Paracetamol 500mg</div>
+                        <div class="product-price">$5.99</div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-pills fa-2x"></i>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Vitamina C 1000mg</div>
+                        <div class="product-price">$12.50</div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-prescription-bottle fa-2x"></i>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Jarabe para la Tos</div>
+                        <div class="product-price">$8.75</div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-capsules fa-2x"></i>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Omega 3</div>
+                        <div class="product-price">$15.99</div>
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Perfil de Usuario -->
+        <div class="section">
+            <div class="section-header">
+                <h3>Mi Perfil</h3>
+                <button class="btn btn-primary" id="editProfileBtn">
+                    <i class="fas fa-user-edit"></i> Editar Perfil
+                </button>
+            </div>
+            
+            <div class="profile-section">
+                <div class="profile-sidebar">
+                    <div class="profile-nav">
+                        <a href="#" class="profile-nav-item active">Información Personal</a>
+                        <a href="#" class="profile-nav-item">Direcciones</a>
+                        <a href="#" class="profile-nav-item">Métodos de Pago</a>
+                        <a href="#" class="profile-nav-item">Preferencias</a>
+                        <a href="#" class="profile-nav-item">Seguridad</a>
+                    </div>
+                </div>
+                
+                <div class="profile-content">
+                    <form id="profileForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre</label>
+                                <input type="text" value="María" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label>Apellidos</label>
+                                <input type="text" value="González López" readonly>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Correo Electrónico</label>
+                                <input type="email" value="maria.gonzalez@email.com" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label>Teléfono</label>
+                                <input type="text" value="+57 324 567 890" readonly>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Fecha de Nacimiento</label>
+                            <input type="text" value="15/03/1985" readonly>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Dirección Principal</label>
+                            <textarea readonly>Carrera 48 #65-32, Barrio El Poblado, Medellín, Antioquia, Colombia.</textarea>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Medi Plus</h4>
+                <p>Para mejorar tu salud, siempre está Mediplus.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                    <li><a href="#">Mi Cuenta</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i> Calle 10A #43B-27, Barrio Laureles, Medellín, Antioquia, Colombia.</li>
+                    <li><i class="fas fa-phone"></i> +57 302 531 7090</li>
+                    <li><i class="fas fa-envelope"></i> info@mediplus.com</li>
+                </ul>
+            </div>
+            
+            
+        </div>
+        
+        <div class="copyright">
+            &copy; 2025 Medi Plus. Todos los derechos reservados.
+        </div>
+    </footer>
+
+   
+</body>
+</html>

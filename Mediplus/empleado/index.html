@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Empleado - MediPlus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- BARRA LATERAL -->
+    <aside class="sidebar">
+        <div class="profile-section">
+            <div class="profile-photo">
+                <span id="profileInitial">JD</span>
+            </div>
+            <div class="profile-name" id="profileName">Juan Díaz</div>
+            <div class="profile-role">Empleado de Farmacia</div>
+            <div class="profile-status">En línea</div>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="#dashboard" class="nav-link active" data-section="dashboard">
+                <span class="nav-icon">📊</span> Panel Principal
+            </a></li>
+            <li><a href="#buscar" class="nav-link" data-section="buscar">
+                <span class="nav-icon">🔍</span> Buscar Producto
+            </a></li>
+            <li><a href="#ventas" class="nav-link" data-section="ventas">
+                <span class="nav-icon">💳</span> Registrar Venta
+            </a></li>
+            <li><a href="#inventario" class="nav-link" data-section="inventario">
+                <span class="nav-icon">📦</span> Ver Inventario
+            </a></li>
+            <li><a href="#historial" class="nav-link" data-section="historial">
+                <span class="nav-icon">📋</span> Historial
+            </a></li>
+            <li><a href="#perfil" class="nav-link" data-section="perfil">
+                <span class="nav-icon">👤</span> Mi Perfil
+            </a></li>
+        </ul>
+
+        <button class="logout-btn">🚪 Cerrar Sesión</button>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="main-content">
+        <header class="header">
+            <h1>💊 Panel de Empleado - MediPlus</h1>
+            <div class="header-icons">
+                <span class="header-icon" title="Notificaciones">🔔</span>
+                <span class="header-icon" title="Configuración">⚙️</span>
+            </div>
+        </header>
+
+        <div class="content">
+            <!-- DASHBOARD -->
+            <section class="section active" id="dashboard">
+                <div class="card">
+                    <div class="card-title">📊 Panel Principal</div>
+                    <div class="info-box">
+                        Bienvenido al sistema de gestión de farmacia. Aquí puedes consultar el inventario, registrar ventas y gestionar tu información personal.
+                    </div>
+                    <div class="dashboard-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">2,456</div>
+                            <div class="stat-label">Productos Disponibles</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">45</div>
+                            <div class="stat-label">Bajo Stock</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">12</div>
+                            <div class="stat-label">Por Vencer</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">328</div>
+                            <div class="stat-label">Ventas Hoy</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BUSCAR PRODUCTO -->
+            <section class="section" id="buscar">
+                <div class="card">
+                    <div class="card-title">🔍 Buscar Producto</div>
+                    <div class="form-group">
+                        <label>Criterio de Búsqueda</label>
+                        <input type="text" placeholder="Buscar por nombre, principio activo o laboratorio...">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Categoría</label>
+                            <select>
+                                <option>Todas las categorías</option>
+                                <option>Analgésicos</option>
+                                <option>Antibióticos</option>
+                                <option>Antihistamínicos</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Estado Stock</label>
+                            <select>
+                                <option>Todos</option>
+                                <option>Disponibles</option>
+                                <option>Bajo Stock</option>
+                                <option>Agotados</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="margin-top: 15px;">Buscar</button>
+                </div>
+            </section>
+
+            <!-- REGISTRAR VENTA -->
+            <section class="section" id="ventas">
+                <div class="card">
+                    <div class="card-title">💳 Registrar Venta</div>
+                    <div class="alert success">
+                        Completa los campos para registrar una nueva venta.
+                    </div>
+                    <div class="form-group">
+                        <label>Producto</label>
+                        <input type="text" placeholder="Selecciona o busca un producto...">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Cantidad</label>
+                            <input type="number" placeholder="Cantidad a vender" min="1">
+                        </div>
+                        <div class="form-group">
+                            <label>Precio Unitario</label>
+                            <input type="number" placeholder="Precio" step="0.01">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Número de Lote</label>
+                        <input type="text" placeholder="Lote del producto">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Fecha de Vencimiento</label>
+                            <input type="date">
+                        </div>
+                        <div class="form-group">
+                            <label>Cliente (Opcional)</label>
+                            <input type="text" placeholder="Nombre del cliente">
+                        </div>
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn btn-primary">💾 Registrar Venta</button>
+                        <button class="btn btn-secondary">🔄 Limpiar</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VER INVENTARIO -->
+            <section class="section" id="inventario">
+                <div class="card">
+                    <div class="card-title">📦 Estado del Inventario</div>
+                    <div class="info-box">
+                        Vista general del inventario disponible en la farmacia. Solo puedes consultar, las modificaciones las realiza el administrador.
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Stock</th>
+                                <th>Vencimiento</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Paracetamol 500mg</td>
+                                <td>150</td>
+                                <td>2025-12-15</td>
+                                <td><span class="status-badge status-available">Disponible</span></td>
+                            </tr>
+                            <tr>
+                                <td>Ibuprofeno 400mg</td>
+                                <td>8</td>
+                                <td>2025-09-20</td>
+                                <td><span class="status-badge status-low">Bajo Stock</span></td>
+                            </tr>
+                            <tr>
+                                <td>Amoxicilina 500mg</td>
+                                <td>0</td>
+                                <td>-</td>
+                                <td><span class="status-badge status-empty">Agotado</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- HISTORIAL -->
+            <section class="section" id="historial">
+                <div class="card">
+                    <div class="card-title">📋 Historial de Movimientos</div>
+                    <div class="info-box">
+                        Registro de tus últimas transacciones y movimientos en el sistema.
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Tipo</th>
+                                <th>Producto</th>
+                                <th>Cantidad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2024-10-13 14:30</td>
+                                <td>Venta</td>
+                                <td>Paracetamol 500mg</td>
+                                <td>-5</td>
+                            </tr>
+                            <tr>
+                                <td>2024-10-13 10:15</td>
+                                <td>Entrada</td>
+                                <td>Ibuprofeno 400mg</td>
+                                <td>+100</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- MI PERFIL - EDICIÓN -->
+            <section class="section" id="perfil">
+                <div class="card">
+                    <div class="card-title">👤 Mi Perfil - Editar Información</div>
+                    <div class="alert success">
+                        ✓ Información actualizada correctamente
+                    </div>
+                    
+                    <div style="text-align: center; margin-bottom: 30px;">
+                        <div class="profile-photo" style="margin: 0 auto 15px; width: 150px; height: 150px;">
+                            <span id="profileInitialBig">JD</span>
+                        </div>
+                        <button class="btn btn-secondary" style="max-width: 200px; margin: 0 auto;">📷 Cambiar Foto</button>
+                    </div>
+
+                    <form id="profileForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre Completo</label>
+                                <input type="text" id="fullName" value="Juan Díaz" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Correo Electrónico</label>
+                                <input type="email" id="email" value="juan.diaz@farmacia.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Teléfono</label>
+                                <input type="tel" id="phone" value="+57 310 456 7890" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Puesto</label>
+                                <input type="text" value="Empleado de Farmacia" disabled style="background-color: #f3f4f6; cursor: not-allowed;">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Fecha de Ingreso</label>
+                                <input type="date" value="2023-01-15" disabled style="background-color: #f3f4f6; cursor: not-allowed;">
+                            </div>
+                            <div class="form-group">
+                                <label>Turno Asignado</label>
+                                <select id="shift">
+                                    <option>Matutino (6:00 - 14:00)</option>
+                                    <option selected>Vespertino (14:00 - 22:00)</option>
+                                    <option>Nocturno (22:00 - 06:00)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Dirección</label>
+                            <input type="text" id="address" value="Calle 45 #23-67, Apartamento 301" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Notas / Información Adicional</label>
+                            <textarea id="notes" placeholder="Información adicional sobre tu perfil...">Especializado en atención al cliente y productos naturales.</textarea>
+                        </div>
+
+                        <hr>
+
+                        <div class="card-title" style="margin-top: 25px; margin-bottom: 20px;">🔐 Cambiar Contraseña</div>
+                        
+                        <div class="form-group">
+                            <label>Contraseña Actual</label>
+                            <input type="password" placeholder="Ingresa tu contraseña actual">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nueva Contraseña</label>
+                                <input type="password" placeholder="Ingresa una nueva contraseña">
+                            </div>
+                            <div class="form-group">
+                                <label>Confirmar Contraseña</label>
+                                <input type="password" placeholder="Confirma la nueva contraseña">
+                            </div>
+                        </div>
+
+                        <div class="btn-group" style="margin-top: 30px;">
+                            <button type="submit" class="btn btn-primary">💾 Guardar Cambios</button>
+                            <button type="reset" class="btn btn-secondary">🔄 Cancelar</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
